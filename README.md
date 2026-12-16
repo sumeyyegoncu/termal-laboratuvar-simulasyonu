@@ -62,8 +62,8 @@ termal_laboratuvar.exe
 
 ## Proje Dosyaları
 
-- `main.c`: Programın C kaynak kodu.
-- `Rapor.pdf`: Projenin açıklamalarını ve deney sonuçlarını içeren rapor.
+- `projekod.c`: Programın C kaynak kodu.
+- `projerapor.pdf`: Projenin açıklamalarını ve deney sonuçlarını içeren rapor.
 
 ## Hazırlayan
 
