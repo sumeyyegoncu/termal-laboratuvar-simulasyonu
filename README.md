@@ -42,24 +42,6 @@ Programın amacı, sekiz farklı malzemenin fiziksel özelliklerinden yararlanar
 
 Kaynak kodu bir C derleyicisi kullanılarak derlenebilir.
 
-GCC derleyicisi için:
-
-```bash
-gcc main.c -o termal_laboratuvar
-```
-
-Linux veya macOS üzerinde çalıştırmak için:
-
-```bash
-./termal_laboratuvar
-```
-
-Windows üzerinde çalıştırmak için:
-
-```bash
-termal_laboratuvar.exe
-```
-
 ## Proje Dosyaları
 
 - `projekod.c`: Programın C kaynak kodu.
